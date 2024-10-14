@@ -5,7 +5,7 @@ Per semplicità in questo documento vengono utilizzate le seguenti sigle
 | ---- | ----------------------------------------------------------------- |
 | TVN  | Indica cosa tu *devi dare* a noi per la collaborazione scelta     |
 | NVT  | Indica cosa noi *dobbiamo dare* a te per la collaborazione scelta |
-Sono applicate tutte le condizioni dell'organizzazione (guarda le policy, soprattutto la Payment Policy)
+Sono applicate tutte le condizioni dell'organizzazione.
 # Organizzazione
 ## Sponsor
 Requisiti:
@@ -41,14 +41,14 @@ Questa collaborazione ha una scadenza di **30 giorni**, e dopo di ciò si potrà
 I Partners di Thunder Network sono quelle figura che si prestano a offrire il proprio contributo, donando il proprio materiale multimediale alle nostre piattaforme, sia in differita che in esclusiva.
 ## Condivisione dei contenuti
 
-| TVN                                                                                          | NVT                                                                                                            |
-| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Diritto di utilizzo dei tuoi contenuti nei nostri progetti (tramite firma della liberatoria) | Crediti dentro la descrizione o nei commenti del progetto                                                      |
-|                                                                                              | Diritto di recesso                                                                                             |
-|                                                                                              | Pagamento (50% dei **guadagni** prodotti dal tuo contenuto, seguendo la [Payment Policy](Payment%20Policy.md)) |
+| TVN                                                                                          | NVT                                                                                          |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Diritto di utilizzo dei tuoi contenuti nei nostri progetti (tramite firma della liberatoria) | Crediti dentro la descrizione o nei commenti del progetto                                    |
+|                                                                                              | Diritto di recesso                                                                           |
+|                                                                                              | Pagamento (50% dei **guadagni** prodotti dal tuo contenuto, seguendo la accordi individuali) |
 
 ### Cosa offriamo?
-Oltre a garantire i crediti dei partners attraverso link che verranno condivisi all'interno dei loro contenuti e in descrizione, a puro scopo pubblicitario nei loro interessi, garantiamo anche una giusta partizione per eventuali ricavi acquisiti dai contenuti da loro forniti, secondo la nostra [Payment Policy](Payment%20Policy.md), pari al 50%.
+Oltre a garantire i crediti dei partners attraverso link che verranno condivisi all'interno dei loro contenuti e in descrizione, a puro scopo pubblicitario nei loro interessi, garantiamo anche una giusta partizione per eventuali ricavi acquisiti dai contenuti da loro forniti, seguendo accordi individuali.
 ### Liberatoria
 Per garantire la sicurezza legale da entrambi le parti, verrà consegnata al partner una liberatoria, che dovrà essere firmata e restituita.
 ### Diritto di recesso

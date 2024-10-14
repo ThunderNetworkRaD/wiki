@@ -1,3 +1,4 @@
+#todo da aggiornare, da pubblicare sulle varie piattaforme
 Le regole sono obblighi da seguire per la convivenza con altre persone. Noi vogliamo che le nostre comunità siano il più accoglienti possibile per tutti.
 # Regolamento
 Pensiamo che un buon regolamento sia sempre importante per non cadere nell'anarchia.
