@@ -14,7 +14,7 @@ Questa è una lista dei progetti aperti per ogni branca.
 	3. Internet Avatar (AKA InAv, [leggi di più](../RaD/Internet%20Avatar.md))
 	4. MR.Handy
 	5. Fleyd
-2. Entertainment
+2. Studios
 	1. TV Channel
 	2. Radio Channel
 	3. Podcast: Notti Magiche
@@ -22,9 +22,6 @@ Questa è una lista dei progetti aperti per ogni branca.
 3. Community
 	1. Discord
 	2. Telegram
-4. Studios
-	1. Minecraft
-	2. Roblox - Steooo
 # Documenti utili
 - [Rules](Rules.md)
 - [AC](AC.md)
