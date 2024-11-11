@@ -1,0 +1,41 @@
+{
+	"nodes":[
+		{"id":"8c4cd2ff7799b768","x":-240,"y":120,"width":400,"height":400,"type":"group","label":"Bolty"},
+		{"id":"6b1487f558a8969e","x":-188,"y":-84,"width":250,"height":60,"type":"text","text":"Repositories"},
+		{"id":"e02fa188a462b859","x":173,"y":-200,"width":250,"height":60,"type":"text","text":"Streaming Server"},
+		{"id":"47c1fa1df754ec87","x":2245,"y":-20,"width":250,"height":60,"type":"text","text":"MatrixOS"},
+		{"id":"4dc9742466a7c34f","x":1725,"y":186,"width":250,"height":60,"type":"text","text":"Matrix"},
+		{"id":"606f5d477e10a8f2","x":1360,"y":0,"width":250,"height":60,"type":"text","text":"Search Engine"},
+		{"id":"d332d3cd81695864","x":730,"y":120,"width":250,"height":60,"type":"text","text":"Fleyd"},
+		{"id":"c66a634deb655bd8","x":-163,"y":200,"width":250,"height":60,"type":"text","text":"Discord"},
+		{"id":"fb401d70f732dfbe","x":-163,"y":300,"width":250,"height":60,"type":"text","text":"Telegram"},
+		{"id":"4f50e16992ee5631","x":360,"y":330,"width":250,"height":60,"type":"text","text":"InAv"},
+		{"id":"8a37b2112aa29461","x":855,"y":-640,"width":250,"height":60,"type":"text","text":"WebTV"},
+		{"id":"84deeb3d497aa9bb","x":855,"y":-534,"width":250,"height":60,"type":"text","text":"WebRadio"}
+	],
+	"edges":[
+		{"id":"246e3e9628a892a1","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"2"},
+		{"id":"6e5dfbded027b257","fromNode":"4dc9742466a7c34f","fromSide":"right","toNode":"47c1fa1df754ec87","toSide":"left","color":"1"},
+		{"id":"e5778e4e31f91b0a","fromNode":"606f5d477e10a8f2","fromSide":"right","toNode":"47c1fa1df754ec87","toSide":"left","color":"4"},
+		{"id":"e9fc0ff9098713c4","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"47c1fa1df754ec87","toSide":"left","color":"4"},
+		{"id":"0b551616a62a483d","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"4f50e16992ee5631","toSide":"left","color":"1"},
+		{"id":"01a73260db3b2447","fromNode":"4f50e16992ee5631","fromSide":"right","toNode":"47c1fa1df754ec87","toSide":"left","color":"2"},
+		{"id":"3e66cc27f281456e","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"4dc9742466a7c34f","toSide":"left","color":"4"},
+		{"id":"6d2dc340da970d1f","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"e02fa188a462b859","toSide":"left","color":"2"},
+		{"id":"71436850d561e600","fromNode":"e02fa188a462b859","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"4"},
+		{"id":"7d597ece6e9e9e3d","fromNode":"8c4cd2ff7799b768","fromSide":"right","toNode":"d332d3cd81695864","toSide":"left","color":"1"},
+		{"id":"f7382710a933e6b2","fromNode":"d332d3cd81695864","fromSide":"right","toNode":"4dc9742466a7c34f","toSide":"left","color":"3"},
+		{"id":"5f89648412a0182b","fromNode":"d332d3cd81695864","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"3"},
+		{"id":"0a0c2d84e1041a02","fromNode":"4f50e16992ee5631","fromSide":"right","toNode":"4dc9742466a7c34f","toSide":"left","color":"3"},
+		{"id":"7b95a16b3dc47435","fromNode":"4f50e16992ee5631","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"3"},
+		{"id":"d3d143911f56c662","fromNode":"d332d3cd81695864","fromSide":"right","toNode":"47c1fa1df754ec87","toSide":"left","color":"2"},
+		{"id":"4036ceaf0051c66d","fromNode":"606f5d477e10a8f2","fromSide":"right","toNode":"4dc9742466a7c34f","toSide":"left","color":"4"},
+		{"id":"1bea88d85ce4a09f","fromNode":"e02fa188a462b859","fromSide":"right","toNode":"8a37b2112aa29461","toSide":"left","color":"1"},
+		{"id":"3f8274b3076ff9f6","fromNode":"e02fa188a462b859","fromSide":"right","toNode":"84deeb3d497aa9bb","toSide":"left","color":"1"},
+		{"id":"6732d95de2d33a64","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"d332d3cd81695864","toSide":"left","color":"3"},
+		{"id":"30b4dad761bb537c","fromNode":"84deeb3d497aa9bb","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"4"},
+		{"id":"d5af22d1cd4a94b1","fromNode":"8a37b2112aa29461","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"4"},
+		{"id":"0cdd0b670b3a0764","fromNode":"4f50e16992ee5631","fromSide":"right","toNode":"d332d3cd81695864","toSide":"left","color":"1"},
+		{"id":"fa319947eba7a027","fromNode":"4f50e16992ee5631","fromSide":"bottom","toNode":"8c4cd2ff7799b768","toSide":"bottom","fromEnd":"arrow","color":"3"}
+	]
+}
