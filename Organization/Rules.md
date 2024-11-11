@@ -1,3 +1,4 @@
+#todo da aggiornare, da pubblicare sulle varie piattaforme
 Le regole sono obblighi da seguire per la convivenza con altre persone. Noi vogliamo che le nostre comunità siano il più accoglienti possibile per tutti.
 # Regolamento
 Pensiamo che un buon regolamento sia sempre importante per non cadere nell'anarchia.
@@ -33,10 +34,10 @@ Non segnaleremo qui il limite dal quale si considera esagerazione, lasciamo la s
 ## 4 - I tuoi diritti
 ### A - Appello
 Ogni utente ha diritto a 3 appelli, per qualsiasi atto di moderazione preso contro di lui. L'appello può essere richiesto tramite ticket d'amministrazione o contattando un Inquisitore nei messaggi diretti.
-I 3 appelli sono:
-1. **RiMo**: assieme al moderatore originale, ciò consiste nel provare a fare rivalutare la situazione, facendo cambiare il giudizio. 
-2. **MoMo**: assieme a un membro diverso dell'Head Staff, si ricontrolla tutto.
-3. **SuMo**: assieme a un membro del consiglio di Amministrazione, si ricontrolla la validità e si decide se annullare il provvedimento. Per raggiungere questo bisogna avere l'autorizzazione durante il MoMo.
+I 3 appelli possono essere:
+1. grado 1: assieme al moderatore originale, ciò consiste nel provare a fare rivalutare la situazione, facendo cambiare il giudizio. 
+2. grado 2: assieme a un membro diverso dell'Head Staff, si ricontrolla tutto.
+3. grado 3: assieme a un membro del consiglio di Amministrazione, si ricontrolla la validità e si decide se annullare il provvedimento. Per raggiungere questo bisogna avere l'autorizzazione durante l'appello di grado 2.
 Se a seguito dell'appello o durante un controllo dei report dello staff viene trovato un atto ingiusto, se si riesce a dimostrare il volere del moderatore di commettere quell'atto, esso verrà punito.
 ### B - La conoscenza
 Sapere dove uno ha sbagliato molto spesso è importante, perciò ti diamo il diritto di sapere sempre un motivo per un atto di moderazione.

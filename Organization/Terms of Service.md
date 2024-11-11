@@ -1,3 +1,4 @@
+#todo da aggiornare
 Questi termini sono applicati a tutti i servizi e le creazioni di Thunder Network tra cui:
 - I nostri bot discord
     - MR.Handy

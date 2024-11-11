@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"9755920504db53a5","type":"group","x":-525,"y":120,"width":820,"height":120,"label":"https://repo.thundernetwork.org"},
+		{"id":"5984a653844ba9fa","type":"text","text":"Proxy 3","x":-505,"y":140,"width":250,"height":60},
+		{"id":"baa5dff2533ed7d5","type":"text","text":"Proxy 4","x":25,"y":140,"width":250,"height":60},
+		{"id":"4c5a69310dda76b5","type":"text","text":"Sharding Manager 3","x":-505,"y":-179,"width":250,"height":60},
+		{"id":"8f54b946359f92bb","type":"text","text":"Sharding Manager 5","x":25,"y":-179,"width":250,"height":60},
+		{"id":"927a8dcfc2efd0fe","type":"text","text":"File Manager 21","x":25,"y":-453,"width":250,"height":60},
+		{"id":"ba1ba8fb5cccbf2d","type":"text","text":"File Manager 18","x":-280,"y":-453,"width":250,"height":60},
+		{"id":"f936d59930576346","type":"text","text":"File Manager 15: a quale mi connetto?","x":-940,"y":-40,"width":250,"height":60},
+		{"id":"e85382fca8de0674","type":"text","text":"File Manager 15","x":-690,"y":-453,"width":250,"height":60},
+		{"id":"46f85e8f158564af","type":"text","text":"Client","x":-255,"y":430,"width":250,"height":60},
+		{"id":"ee2a40eec919ad84","type":"text","text":"Database\n\n\n| Nome         | Posizione |\n| ------------ | --------- |\n| banane.png   | FM15      |\n| pere.jpeg    | FM18      |\n| jiappone.jar | FM21      |\n\n| ID FM | ID SM |\n| ----- | ----- |\n| FM15  | SM3   |\n| FM21  | SM5   |\n\n\n| ID SM | IP SM           | Port SM |\n| ----- | --------------- | ------- |\n| 3     | 192.168.1.53    | 1265    |\n| 5     | 104.105.106.017 | 1234    |\n\n| ID Proxy | IP Proxy      | Port Proxy |\n| -------- | ------------- | ---------- |\n| 3        | 192.168.1.150 | 561        |","x":560,"y":-344,"width":480,"height":729}
+	],
+	"edges":[
+		{"id":"95188b77b136beb8","fromNode":"8f54b946359f92bb","fromSide":"top","toNode":"927a8dcfc2efd0fe","toSide":"bottom","color":"2"},
+		{"id":"942d14bd443bdf47","fromNode":"8f54b946359f92bb","fromSide":"right","toNode":"ee2a40eec919ad84","toSide":"left"},
+		{"id":"20bbf05b42f45733","fromNode":"4c5a69310dda76b5","fromSide":"top","toNode":"ba1ba8fb5cccbf2d","toSide":"bottom","color":"2"},
+		{"id":"7345c608c74eff26","fromNode":"5984a653844ba9fa","fromSide":"right","toNode":"ee2a40eec919ad84","toSide":"left","fromEnd":"arrow"},
+		{"id":"bed8d1caf113705d","fromNode":"baa5dff2533ed7d5","fromSide":"right","toNode":"ee2a40eec919ad84","toSide":"left"},
+		{"id":"af2ad38ef5a9963e","fromNode":"4c5a69310dda76b5","fromSide":"right","toNode":"ee2a40eec919ad84","toSide":"left"},
+		{"id":"7e6acb2eab0e6d97","fromNode":"4c5a69310dda76b5","fromSide":"top","toNode":"e85382fca8de0674","toSide":"bottom","color":"2"},
+		{"id":"77ffbf62a1a8c01a","fromNode":"f936d59930576346","fromSide":"bottom","toNode":"5984a653844ba9fa","toSide":"left","fromEnd":"arrow","color":"1","label":"connettiti al SM 3!"},
+		{"id":"6eb2355b6eeac7a1","fromNode":"f936d59930576346","fromSide":"top","toNode":"e85382fca8de0674","toSide":"left","color":"3"},
+		{"id":"649daa868da79307","fromNode":"5984a653844ba9fa","fromSide":"top","toNode":"8f54b946359f92bb","toSide":"bottom","color":"1"},
+		{"id":"8974b4f9bbc46b90","fromNode":"927a8dcfc2efd0fe","fromSide":"bottom","toNode":"5984a653844ba9fa","toSide":"top","toEnd":"none","color":"1"},
+		{"id":"48f6dc098274af4b","fromNode":"5984a653844ba9fa","fromSide":"bottom","toNode":"46f85e8f158564af","toSide":"left","color":"1"}
+	]
+}
