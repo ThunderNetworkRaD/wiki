@@ -1,17 +1,18 @@
 {
 	"nodes":[
-		{"id":"8c4cd2ff7799b768","x":-240,"y":120,"width":400,"height":400,"type":"group","label":"Bolty"},
-		{"id":"6b1487f558a8969e","x":-188,"y":-84,"width":250,"height":60,"type":"text","text":"Repositories"},
-		{"id":"e02fa188a462b859","x":173,"y":-200,"width":250,"height":60,"type":"text","text":"Streaming Server"},
-		{"id":"47c1fa1df754ec87","x":2245,"y":-20,"width":250,"height":60,"type":"text","text":"MatrixOS"},
-		{"id":"4dc9742466a7c34f","x":1725,"y":186,"width":250,"height":60,"type":"text","text":"Matrix"},
-		{"id":"606f5d477e10a8f2","x":1360,"y":0,"width":250,"height":60,"type":"text","text":"Search Engine"},
-		{"id":"d332d3cd81695864","x":730,"y":120,"width":250,"height":60,"type":"text","text":"Fleyd"},
-		{"id":"c66a634deb655bd8","x":-163,"y":200,"width":250,"height":60,"type":"text","text":"Discord"},
-		{"id":"fb401d70f732dfbe","x":-163,"y":300,"width":250,"height":60,"type":"text","text":"Telegram"},
-		{"id":"4f50e16992ee5631","x":360,"y":330,"width":250,"height":60,"type":"text","text":"InAv"},
-		{"id":"8a37b2112aa29461","x":855,"y":-640,"width":250,"height":60,"type":"text","text":"WebTV"},
-		{"id":"84deeb3d497aa9bb","x":855,"y":-534,"width":250,"height":60,"type":"text","text":"WebRadio"}
+		{"id":"8c4cd2ff7799b768","type":"group","x":-240,"y":120,"width":400,"height":400,"label":"Bolty"},
+		{"id":"6b1487f558a8969e","type":"text","text":"Repositories","x":-188,"y":-84,"width":250,"height":60},
+		{"id":"e02fa188a462b859","type":"text","text":"Streaming Server","x":173,"y":-200,"width":250,"height":60},
+		{"id":"606f5d477e10a8f2","type":"text","text":"Search Engine","x":1360,"y":0,"width":250,"height":60},
+		{"id":"d332d3cd81695864","type":"text","text":"Fleyd","x":730,"y":120,"width":250,"height":60},
+		{"id":"c66a634deb655bd8","type":"text","text":"Discord","x":-163,"y":200,"width":250,"height":60},
+		{"id":"fb401d70f732dfbe","type":"text","text":"Telegram","x":-163,"y":300,"width":250,"height":60},
+		{"id":"4f50e16992ee5631","type":"text","text":"InAv","x":360,"y":330,"width":250,"height":60},
+		{"id":"8a37b2112aa29461","type":"text","text":"WebTV","x":855,"y":-640,"width":250,"height":60},
+		{"id":"84deeb3d497aa9bb","type":"text","text":"WebRadio","x":855,"y":-534,"width":250,"height":60},
+		{"id":"47c1fa1df754ec87","type":"text","text":"MatrixOS","x":2245,"y":-20,"width":250,"height":60},
+		{"id":"4dc9742466a7c34f","type":"text","text":"Matrix","x":1725,"y":186,"width":250,"height":60},
+		{"id":"9fc087c596d6c278","x":-188,"y":-360,"width":250,"height":60,"type":"text","text":"Thunder Shield"}
 	],
 	"edges":[
 		{"id":"246e3e9628a892a1","fromNode":"6b1487f558a8969e","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"2"},
@@ -36,6 +37,8 @@
 		{"id":"30b4dad761bb537c","fromNode":"84deeb3d497aa9bb","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"4"},
 		{"id":"d5af22d1cd4a94b1","fromNode":"8a37b2112aa29461","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"4"},
 		{"id":"0cdd0b670b3a0764","fromNode":"4f50e16992ee5631","fromSide":"right","toNode":"d332d3cd81695864","toSide":"left","color":"1"},
-		{"id":"fa319947eba7a027","fromNode":"4f50e16992ee5631","fromSide":"bottom","toNode":"8c4cd2ff7799b768","toSide":"bottom","fromEnd":"arrow","color":"3"}
+		{"id":"fa319947eba7a027","fromNode":"4f50e16992ee5631","fromSide":"bottom","toNode":"8c4cd2ff7799b768","toSide":"bottom","fromEnd":"arrow","color":"3"},
+		{"id":"5e232f68a36c975c","fromNode":"9fc087c596d6c278","fromSide":"right","toNode":"606f5d477e10a8f2","toSide":"left","color":"2"},
+		{"id":"7a82756188c1c42e","fromNode":"9fc087c596d6c278","fromSide":"bottom","toNode":"6b1487f558a8969e","toSide":"top","fromEnd":"arrow","color":"1"}
 	]
 }
