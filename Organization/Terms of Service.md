@@ -2,6 +2,7 @@
 | Ultimo aggiornamento | 13/11/2024 |
 | -------------------- | ---------- |
 | In vigore da         | 20/11/2024 |
+
 I presenti termini stabiliscono i nostri reciproci obblighi legali. Si applicano all'utilizzo dei nostri servizi da parte dell'utente.
 # 0. Definizioni
 Chiarimenti sui termini utilizzati
