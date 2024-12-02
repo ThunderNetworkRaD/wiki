@@ -1,6 +1,7 @@
 | Ultimo aggiornamento | 02/12/2024 |
 | -------------------- | ---------- |
-| In vigore da         | 03/11/2024 |
+| In vigore da         | 02/11/2024 |
+
 Le regole sono obblighi da seguire per la convivenza con altre persone. Noi vogliamo che le nostre comunità siano il più accoglienti possibile per tutti.
 # Regolamento
 Pensiamo che un buon regolamento sia sempre importante per non cadere nell'anarchia.
