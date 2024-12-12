@@ -15,9 +15,9 @@
               "state": {
                 "file": "Project.canvas",
                 "viewState": {
-                  "x": 1166.0226749489455,
-                  "y": 194.7863846568475,
-                  "zoom": -2.771808528045156
+                  "x": 114.54798577598427,
+                  "y": -146.03898209001474,
+                  "zoom": -1.065207702319457
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -152,7 +152,9 @@
   },
   "active": "c21ff790ada153bc",
   "lastOpenFiles": [
+    "BigProject.canvas",
     "Project.canvas",
-    "Untitled.md"
+    "Untitled.md",
+    "Untitled"
   ]
 }
