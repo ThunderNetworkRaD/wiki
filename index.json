@@ -20,13 +20,13 @@
         },
         {
             "title": "Terms of Service",
-            "path": "Organization/Terms of Service.md",
+            "path": "Organization/Terms%20of%20Service.md",
             "slug": "tos",
             "type": "md"
         },
         {
             "title": "Privacy Policy",
-            "path": "Organization/Privacy Policy.md",
+            "path": "Organization/Privacy%20Policy.md",
             "slug": "privacy",
             "type": "md"
         }
