@@ -11,6 +11,24 @@
             "path": "RaD/RaD.md",
             "slug": "RaD",
             "type": "md"
+        },
+        {
+            "title": "Rules",
+            "path": "Organization/Rules.md",
+            "slug": "rules",
+            "type": "md"
+        },
+        {
+            "title": "Terms of Service",
+            "path": "Organization/Terms of Service.md",
+            "slug": "tos",
+            "type": "md"
+        },
+        {
+            "title": "Privacy Policy",
+            "path": "Organization/Privacy Policy.md",
+            "slug": "privacy",
+            "type": "md"
         }
     ]
 }
