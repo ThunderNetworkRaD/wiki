@@ -3,12 +3,12 @@
         {
             "title": "Index",
             "path": "README.md",
-            "slug": "/README.md",
+            "slug": "index",
             "type": "md"
         },
         {
             "title": "RaD",
-            "path": "./RaD/RaD.md",
+            "path": "RaD/RaD.md",
             "slug": "RaD",
             "type": "md"
         }
