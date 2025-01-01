@@ -1,14 +1,14 @@
 {
     "public": [
         {
-            "name": "Index",
+            "title": "Index",
             "path": "README.md",
             "slug": "",
             "type": "md",
             "updated": "2021-10-06T00:00:00.000Z"
         },
         {
-            "name": "RaD",
+            "title": "RaD",
             "path": "./RaD/about.md",
             "slug": "RaD",
             "type": "md",
