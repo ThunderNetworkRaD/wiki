@@ -8,7 +8,7 @@
         },
         {
             "title": "RaD",
-            "path": "./RaD/about.md",
+            "path": "./RaD/RaD.md",
             "slug": "RaD",
             "type": "md"
         }
