@@ -1,0 +1,34 @@
+{
+    "public": [
+        {
+            "title": "Index",
+            "path": "README.md",
+            "slug": "index",
+            "type": "md"
+        },
+        {
+            "title": "RaD",
+            "path": "RaD/RaD.md",
+            "slug": "RaD",
+            "type": "md"
+        },
+        {
+            "title": "Rules",
+            "path": "Organization/Rules.md",
+            "slug": "rules",
+            "type": "md"
+        },
+        {
+            "title": "Terms of Service",
+            "path": "Organization/Terms%20of%20Service.md",
+            "slug": "tos",
+            "type": "md"
+        },
+        {
+            "title": "Privacy Policy",
+            "path": "Organization/Privacy%20Policy.md",
+            "slug": "privacy",
+            "type": "md"
+        }
+    ]
+}
