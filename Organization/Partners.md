@@ -37,7 +37,7 @@ Questa collaborazione, diventata standard di molti server discord in italia, ti 
 | Pubblicare la nostra descrizione nel tuo canale | Pubblicare la tua descrizione nel nostro canale |
 | Rimanere nel nostro server discord              | Rimanere nel tuo server discord                 |
 Questa collaborazione ha una scadenza di **30 giorni**, e dopo di ciò si potrà rifare.
-# Entertainment
+# Studios
 I Partners di Thunder Network sono quelle figura che si prestano a offrire il proprio contributo, donando il proprio materiale multimediale alle nostre piattaforme, sia in differita che in esclusiva.
 ## Condivisione dei contenuti
 
@@ -52,7 +52,18 @@ Oltre a garantire i crediti dei partners attraverso link che verranno condivisi 
 ### Liberatoria
 Per garantire la sicurezza legale da entrambi le parti, verrà consegnata al partner una liberatoria, che dovrà essere firmata e restituita.
 ### Diritto di recesso
-In qualunque momento il partner può decidere di interrompere la collaborazione, e non condividere più alcun contenuto in futuro. Tuttavia, Thunder Network può usufruire dei contenuti inviati durante il periodo di collaborazione, dalla firma della liberatoria fino al recesso e verrà interrotta la partizione per eventuali ricavi acquisiti dalla data di recesso. 
+In qualunque momento il partner può decidere di interrompere la collaborazione, e non condividere più alcun contenuto in futuro. Tuttavia, Thunder Network può usufruire dei contenuti condivisi durante il periodo di collaborazione, dalla firma della liberatoria fino al recesso e verrà interrotta la partizione per eventuali ricavi acquisiti dalla data di recesso. 
+## Sponsor AR
+Requisiti:
+- Il progetto per cui si chiede lo sponsor **deve** essere già avviato
+Questo livello permette a qualsiasi entità di aiutare il progetto con pubblicità in cambio di altra pubblicità.
+
+| TVN                          | NVT                                         |
+| ---------------------------- | ------------------------------------------- |
+| Pubblicità verso il progetto | Pubblicità verso il tuo progetto/canale<br> |
+### Recesso
+Il recesso può essere effettuato da entrambe le parti per qualsiasi ragione.
+L'annuncio del recesso **deve** essere dato con *minimo* **una settimana** di anticipo.
 # RaD
 ## Collaborazione
 Questo programma ti permette di entrare a lavorare direttamente nel progetto in prima persona o con il tuo gruppo.
