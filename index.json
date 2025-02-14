@@ -13,6 +13,12 @@
             "type": "md"
         },
         {
+            "title": "Bolty",
+            "path": "RaD/Bolty.md",
+            "slug": "bolty",
+            "type": "md"
+        },
+        {
             "title": "Rules",
             "path": "Organization/Rules.md",
             "slug": "rules",
