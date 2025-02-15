@@ -1,10 +1,10 @@
-anche noto come *Ricerca e Sviluppo* (dall'inglese *Research and Development*), e la branca che si occupa dello sviluppo di nuovi progetti tecnologici, scientifici ed informatici, tra cui [Bolty](Bolty.md) e Internet Avatar.
+anche noto come *Ricerca e Sviluppo* (dall'inglese *Research and Development*), è la branca che si occupa dello sviluppo di nuovi progetti tecnologici, scientifici ed informatici, tra cui [Bolty](Bolty.md) e Internet Avatar.
 
-A febbraio 2024 questa branca è stata suddivisa in 2 gruppi che si occupano collaborando delle due funzioni principali.
+A febbraio 2024 questa branca è stata suddivisa in 2 gruppi che si occupano collaborando tra esse per la realizzazione dei nostri progetti.
 # Il gruppo di ricerca
 > ⚠️ Questa sezione dell'organizzazione è ancora sotto modifica da parte del Consiglio di Amministrazione. Pertanto potrebbe non avere più informazioni corrette al momento della lettura e potrebbe venire modificata in qualsiasi momento.
 
-Il gruppo di ricerca è un gruppo di persone che hanno la possibilità di scegliere tra un paniere di argomenti da approfondire o da ricercare (inteso come continuare la ricerca, *"avventurarsi nell'ignoto"*).
+Il gruppo di ricerca è un gruppo di persone che hanno la possibilità di scegliere tra degli argomenti da approfondire o da ricercare (inteso come continuare la ricerca, *"avventurarsi nell'ignoto"*).
 Questo gruppo ha i seguenti compiti:
 - Ricerca di informazioni per i progetti, ad esempio curiosità per i video o informazioni utili per i software
 - Analisi delle statistiche e delle analitiche delle piattaforme e proiezioni future
@@ -17,7 +17,7 @@ Ogni membro di un team non è ristretto solo al suo team di appartenenza, ma pu�
 ## I progetti principali
 ### Attivi
 I progetti attivi già annunciati includono:
-1. Bolty
+1. [Bolty](Bolty.md)
 2. Lighting Repositories
 ### Sospesi
 I progetti sospesi sono progetti non necessari in tempi brevi o che il pubblico non desidera nell'immediato. Essi includono:
