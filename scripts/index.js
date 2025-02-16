@@ -44,6 +44,7 @@ branches.forEach(branch => {
     if (data.public === "true") {
       index.push({
         slug: data.slug || file.replace(repoDir, "").replace(/\.md$/, "").replace(/ /g, "%20").slice(1),
+        path: file.replace(repoDir, "").replace(/\.md$/, "").replace(/ /g, "%20").slice(1),
         language: branch, // Imposta la lingua dalla branch
         ...data
       });
