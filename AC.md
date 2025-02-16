@@ -1,3 +1,5 @@
+⚠️Da aggiornare
+
 Il Consiglio di Amministrazione è un gruppo di persone ad accesso ristretto. Il suo compito è prendere le decisioni nell'interesse dell'organizzazione.
 # Ingresso
 L'ingresso nel consiglio di amministrazione è ristretto alle persone invitate.

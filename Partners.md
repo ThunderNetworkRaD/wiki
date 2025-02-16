@@ -1,3 +1,5 @@
+⚠️Da aggiornare
+
 Questo file descrive alcuni degli accordi principali con cui si può diventare Partner di Thunder Network. La revisione e la gestione delle collaborazioni è esclusiva degli **External Affairs**.
 Per semplicità in questo documento vengono utilizzate le seguenti sigle
 

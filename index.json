@@ -20,19 +20,19 @@
         },
         {
             "title": "Rules",
-            "path": "Organization/Rules.md",
+            "path": "Rules.md",
             "slug": "rules",
             "type": "md"
         },
         {
             "title": "Terms of Service",
-            "path": "Organization/Terms%20of%20Service.md",
+            "path": "Terms%20of%20Service.md",
             "slug": "tos",
             "type": "md"
         },
         {
             "title": "Privacy Policy",
-            "path": "Organization/Privacy%20Policy.md",
+            "path": "Privacy%20Policy.md",
             "slug": "privacy",
             "type": "md"
         }

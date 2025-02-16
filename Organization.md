@@ -1,3 +1,5 @@
+⚠️Da aggiornare
+
 Thunder Network è un'organizzazione che, per semplificare la gestione, è stata suddivisa meticolosamente.
 Ogni divisione è chiamata **branca**, gestita da un proprietario; le branche sono le seguenti:
 - Research and Development (AKA RaD)
