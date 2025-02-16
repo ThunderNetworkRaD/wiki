@@ -1,3 +1,12 @@
+---
+title: Rules
+description: Rules for the community.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "true"
+slug: rules
+---
+
 | Ultimo aggiornamento | 02/12/2024 |
 | -------------------- | ---------- |
 | In vigore da         | 02/11/2024 |

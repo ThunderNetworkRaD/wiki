@@ -1,3 +1,12 @@
+---
+title: Lighting Repositories
+description: Informations about Lighting Repositories.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: rad/lr
+---
+
 # Proxy
 Il proxy reindirizza le richieste allo sharder che contiene l'host del file, e aspetta che gli venga inviato il file. Ha un ip pubblico.
 Se il filer che contiene il file ha un ip pubblico manda direttamente la richiesta al filer.

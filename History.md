@@ -1,3 +1,12 @@
+---
+title: History
+description: Informations about Thunder Network's History.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: history
+---
+
 > Questo documento è a scopo illustrativo.
 
 Gran parte di questo documento è narrato dal punto di vista di KillerBossOriginal.

@@ -1,3 +1,12 @@
+---
+title: Staff
+description: Informations about Thunder Network Staff.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "true"
+slug: staff
+---
+
 In questo documento sono raggruppate tutte le regole dello staff.
 # Adesione
 Vuoi diventare un membro dello staff di Thunder Network?

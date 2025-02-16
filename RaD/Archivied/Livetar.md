@@ -1,3 +1,12 @@
+---
+title: Livetar
+description: Informations about Livetar.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: rad/livetar
+---
+
 > Avvertenza: Questa pagina è dedicata ad un'idea per un progetto ancora in fase di sviluppo, pertanto sia l'idea che il risultato finale possono essere modificati o scartati in qualsiasi momento.
 
 Livetar sarà il primo social game al mondo, con interazioni in tempo reale tra gli utenti.

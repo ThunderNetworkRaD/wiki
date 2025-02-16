@@ -1,3 +1,12 @@
+---
+title: Database in Lighting Repositories
+description: Informations about database usage in the Lighting Repositories.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: rad/lr/database
+---
+
 Il database serve per salvare una lista di tutti i file salvati dentro il sistema.
 Schema:
 ```json

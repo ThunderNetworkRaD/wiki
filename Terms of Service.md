@@ -1,3 +1,11 @@
+---
+title: Terms of Service
+description: I nostri termini di servizio.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "true"
+slug: terms
+---
 
 | Ultimo aggiornamento | 02/12/2024 |
 | -------------------- | ---------- |

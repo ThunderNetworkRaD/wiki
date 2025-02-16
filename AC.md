@@ -1,3 +1,12 @@
+---
+title: Administration Council
+description: Informations about Thunder Network's Administration Council.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: ac
+---
+
 ⚠️Da aggiornare
 
 Il Consiglio di Amministrazione è un gruppo di persone ad accesso ristretto. Il suo compito è prendere le decisioni nell'interesse dell'organizzazione.

@@ -1,3 +1,12 @@
+---
+title: The Mind
+description: Informations about The Mind.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: rad/the-mind
+---
+
 > Avvertenza: Questa pagina è dedicata ad un'idea per un progetto ancora in fase di sviluppo, pertanto sia l'idea che il risultato finale possono essere modificati o scartati in qualsiasi momento.
 
 The Mind è un server HTTP che funzionerà come cervello centrale per i prodotti di Thunder Network.

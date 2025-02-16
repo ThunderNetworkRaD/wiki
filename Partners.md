@@ -1,3 +1,12 @@
+---
+title: Partners
+description: Informations about Thunder Network Partners.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: partners
+---
+
 ⚠️Da aggiornare
 
 Questo file descrive alcuni degli accordi principali con cui si può diventare Partner di Thunder Network. La revisione e la gestione delle collaborazioni è esclusiva degli **External Affairs**.

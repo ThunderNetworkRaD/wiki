@@ -1,3 +1,12 @@
+---
+title: Research and Development
+description: Informations about ThunderNetworkRaD.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "true"
+slug: RaD
+---
+
 anche noto come *Ricerca e Sviluppo* (dall'inglese *Research and Development*), è la branca che si occupa dello sviluppo di nuovi progetti tecnologici, scientifici ed informatici, tra cui [Bolty](Bolty.md) e Internet Avatar.
 
 A febbraio 2024 questa branca è stata suddivisa in 2 gruppi che si occupano collaborando tra esse per la realizzazione dei nostri progetti.

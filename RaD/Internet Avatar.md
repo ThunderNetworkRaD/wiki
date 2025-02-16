@@ -1,3 +1,12 @@
+---
+title: Internet Avatar
+description: Informations about Internet Avatar.
+image: 
+date: 2025.02.16T18.00.00.000Z
+public: "false"
+slug: rad/internet-avatar
+---
+
 > Avvertenza: Questa pagina è dedicata ad un'idea per un progetto ancora in fase di sviluppo, pertanto sia l'idea che il risultato finale possono essere modificati o scartati in qualsiasi momento.
 
 Internet Avatar è stato pensato come un sistema per riunire molteplici account.
