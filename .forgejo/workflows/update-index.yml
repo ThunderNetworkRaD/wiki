@@ -19,7 +19,7 @@ jobs:
           node-version: '16'
 
       - name: Installa dipendenze
-        run: npm ci
+        run: npm i
 
       - name: Genera index.json
         run: npm run index
