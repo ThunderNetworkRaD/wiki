@@ -1,17 +1,18 @@
-name: Aggiorna index.json e aggiungilo alla Release
+name: Generate Global Index on Release
 
 on:
   release:
     types: [published]
 
 jobs:
-  update-index:
+  generate-index:
     runs-on: docker
+
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.release.target_commitish }}
+          fetch-depth: 0  # Clona tutte le branch
 
       - name: Setup Node.js
         uses: actions/setup-node@v3
@@ -24,17 +25,9 @@ jobs:
       - name: Genera index.json
         run: npm run index
 
-      - name: Verifica modifiche in index.json
-        id: check_changes
-        run: |
-          if git diff --quiet index.json; then
-            echo "changed=false" >> $GITHUB_ENV
-          else
-            echo "changed=true" >> $GITHUB_ENV
-          fi
-
-      - name: Aggiungi index.json alla Release
+      - name: Aggiungi index.json alla release
         uses: earl-warren/action-gh-release@v1
         with:
           files: index.json
           token: ${{ secrets.GITHUB_TOKEN }}
+
