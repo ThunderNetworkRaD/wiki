@@ -34,7 +34,7 @@ jobs:
           fi
 
       - name: Aggiungi index.json alla Release
-        uses: ThunderNetworkRaD/action-gh-release
+        uses: ThunderNetworkRaD/action-gh-release@v1
         with:
           files: index.json
           token: ${{ secrets.GITHUB_TOKEN }}
