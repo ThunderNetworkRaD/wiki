@@ -6,7 +6,6 @@ date: 2025.02.16T18.00.00.000Z
 public: "true"
 slug: staff
 ---
-
 In questo documento sono raggruppate tutte le regole dello staff.
 # Adesione
 Vuoi diventare un membro dello staff di Thunder Network?
@@ -135,6 +134,28 @@ Per entrare devi essere a conoscenza di:
 	9. Extra
 		1. Se vediamo un grande impegno su un determinato argomento, potremmo aggiungere alcuni punti.
 		2. Se notiamo comportamenti non adeguati potremmo rimuovere alcuni punti.
+# Linee guida per la moderazione
+## Gli avvisi ("*warn*")
+1. E' considerato atto di moderazione "temporaneo".
+2. Usalo sempre come prima risorsa, appena viene fatto qualcosa di *contro le regole*.
+3. Non è niente di male, è solo per fare in modo che gli altri moderatori sappiano che ha già ricevuto un avviso su un determinato argomento.
+4. Dopo 30 giorni non viene più calcolato come penalizzazione, almeno che non venga commesso di nuovo lo stesso "errore".
+## La sospensione ("*il timeout*")
+1. E' considerato atto di moderazione "temporaneo".
+2. Se dopo un avviso un utente **arreca disturbo**, a qualcuno o qualcosa, questo è il secondo tipo di atto che un moderatore può intraprendere.
+3. Serve a sospendere temporaneamente un utente dall'utilizzo di *un* determinato servizio.
+## La quarantena
+1. Questo non è un atto di moderazione e in quanto tale **non va utilizzato** se non per gli scopi qui descritti.
+2. La quarantena va utilizzata soltanto se l'utente è in giudizio sospeso.
+## Il ban
+1. E' considerato atto di moderazione "permanente".
+2. Deve essere autorizzato dagli Affari Interni, giustificato e provato.
+3. Qualsiasi moderatore può richiedere un ban, per farlo deve scrivere in DM ad un membro degli Affari Interni.
+4. Se il ban dovesse venire approvato, verrà diramata l'inchiesta agli Amministratori, ai Supervisori ed al Consiglio di Amministrazione, e verrà intimato ad essi di eseguire il ban.
+5. Il ban è globale, ovvero se una persona è bandita da discord, anche i suoi account su altre piattaforme devono essere banditi.
+## L'espulsione ("*il kick*")
+1. Questo non è un atto di moderazione e in quanto tale **non va utilizzato** se non per gli scopi qui descritti.
+2. L'espulsione è utilizzata solo per rimuovere membri inattivi o account sospetti dopo un raid.
 # Dimissioni
 Le dimissioni vanno richieste al proprio referente all'interno del progetto.
 Per richiedere le dimissioni basta mandare una copia compilata del testo riportato qui sotto inviata in un ticket.
