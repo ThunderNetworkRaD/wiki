@@ -6,7 +6,6 @@ date: 2025.02.16T18.00.00.000Z
 public: "true"
 slug: rules
 ---
-
 Ogni modifica a questo documento verrà annunciata e deve essere accettata da chiunque fornisca informazioni a Thunder Network.
 Prendiamo solo i dati richiesti dai nostri servizi per funzionare, essi includono ma non sono limitati a:
 1. Informazioni date dall'utente dentro forms e registrazioni:
