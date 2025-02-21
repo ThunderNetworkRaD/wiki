@@ -159,10 +159,12 @@ Per entrare devi essere a conoscenza di:
 # Dimissioni
 Le dimissioni vanno richieste al proprio referente all'interno del progetto.
 Per richiedere le dimissioni basta mandare una copia compilata del testo riportato qui sotto inviata in un ticket.
+
 ```
 Io <nome>, richiedo le dimissioni da <nome progetto> per ragione <ragione>.
 Sono al corrente che richiedendo le dimissioni i dati verranno trattati seguendo i regolamento, e i materiali da me creati per i progetti rimarranno di proprità di Thunder Network.
 ```
+
 Come `<nome progetto>` inserire uno dei seguenti:
 - `TN` se si desidera dare le dimissioni totali
 - Cercare in [Organization](Organization.md) il nome del progetto.
