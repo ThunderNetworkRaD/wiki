@@ -53,3 +53,28 @@ Deve anche identificarsi sullo sharder in modo che questo possa inoltrare corret
 - E' connesso ad uno sharder
 - Riceve le richieste di invio di un file da uno sharder
 - Invia il file al proxy per farlo ricevere all'utente
+---
+Nuovo sistema
+- Server:
+	- [ ] file
+		- [ ] get, file
+		- [ ] http: upload (html form)
+		- [ ] ws: upload
+		- [ ] delete, file
+	- [ ] text
+		- [ ] post, name, content
+		- [ ] delete, name
+		- [ ] put, name, new content
+		- [ ] patch, name, diff
+	- [ ] net
+		- [ ] ws: send, to
+		- [ ] ws: receive, from
+		- [ ] ws: bridge, from, to
+		- [ ] ws direct (a server connect to another, public IP, the path MUST contain the proxy)
+		- [ ] find best path
+		- [ ] request to enable the bridge
+			- [ ] recursive request (a proxy ask to the proxy after)
+			- [ ] direct request (the manager ask to all the proxies)
+		- [ ] find best proxy
+		- [ ] load (how many requests)
+		- [ ] better to move (too many requests, divide the requests to multiple servers)

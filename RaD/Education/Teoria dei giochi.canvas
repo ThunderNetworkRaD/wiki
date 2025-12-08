@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"b0864c65440e39d2","type":"group","x":160,"y":-203,"width":610,"height":220,"label":"Momento 2"},
+		{"id":"ef7c6e562cf4c338","type":"group","x":-436,"y":-143,"width":586,"height":220,"label":"Momento 1"},
+		{"id":"713a9863c84f2876","type":"text","text":"Devo attaccare Nozzo?","x":-416,"y":-63,"width":250,"height":60},
+		{"id":"b1eea9b610635b20","type":"text","text":"Si","x":-120,"y":-123,"width":250,"height":60},
+		{"id":"708532d4a40799c8","type":"text","text":"No (2; 2)","x":-120,"y":-3,"width":250,"height":60},
+		{"id":"657202fe1acc5d7d","type":"text","text":"Nozzo deve difendersi?","x":180,"y":-123,"width":250,"height":60},
+		{"id":"5e99ada29bd45e9e","type":"text","text":"Si (-3; -4)","x":500,"y":-183,"width":250,"height":60},
+		{"id":"439f8456056bece4","type":"text","text":"No (8; -10)","x":500,"y":-63,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"bad397da7131595b","fromNode":"713a9863c84f2876","fromSide":"right","toNode":"b1eea9b610635b20","toSide":"left"},
+		{"id":"236ce90fe006b28b","fromNode":"713a9863c84f2876","fromSide":"right","toNode":"708532d4a40799c8","toSide":"left"},
+		{"id":"95d992f9fd63084d","fromNode":"b1eea9b610635b20","fromSide":"right","toNode":"657202fe1acc5d7d","toSide":"left"},
+		{"id":"2e8b18a30b8ac268","fromNode":"657202fe1acc5d7d","fromSide":"right","toNode":"5e99ada29bd45e9e","toSide":"left"},
+		{"id":"49c1f0127e3fc94f","fromNode":"657202fe1acc5d7d","fromSide":"right","toNode":"439f8456056bece4","toSide":"left"}
+	]
+}

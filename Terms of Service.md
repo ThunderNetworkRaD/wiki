@@ -29,7 +29,6 @@ Chiarimenti sui termini utilizzati
 13. `pubblico`: qualsiasi spazio accessibile tramite internet, senza invito ne approvazione.
 14. `pubblicato`: reso disponibile almeno una volta al pubblico.
 15. `rischio`: include anche il *rischio di una "brutta" esperienza*.
-
 # 1. Generali
 1. I termini includono anche i seguenti documenti:
 	1. [Privacy Policy](Privacy%20Policy.md), informa l'utente sulla nostra gestione dei suoi dati.
@@ -86,7 +85,6 @@ Quando si utilizzano i nostri servizi, l'utente deve rispettare i termini e tutt
 - **utilizzare i servizi per fare del male a se stesso o ad altri**, incluso male fisico, economico, morale o danni ai possedimenti. Tra le altre cose, questo include provare a ottenere l'accesso all'account di un altro utente, o qualsiasi porzione non pubblica dei servizi, violare i diritti di proprietà intellettuale altrui o qualsiasi altro diritto proprietario, sfruttare, molestare, bullizzare, spammare, auto-messaggiare o auto-chiamare persone tramite i nostri servizi.
 - **utilizzare i servizi per arrecare danno all'organizzazione**, Tra le altre cose, ciò include il tentativo di ottenere l'accesso o di attaccare i nostri sistemi, effettuare lo "scraping" dei nostri servizi senza il nostro consenso scritto, trasmettere virus o altro codice dannoso ai nostri servizi, abusare di o effettuare frode ai nostri danni o ai danni dei nostri sistemi di pagamento, copiare il nostro prodotto o utilizzare la nostra proprietà intellettuale senza autorizzazione e abusare dei nostri meccanismi di segnalazione o servizio clienti.
 - **utilizzare i servizi per qualcosa di illegale**, sia durante la pianificazione dell'azione si durante l'esecuzione
-
 # 5. Risoluzione dei termini
 Per risolvere il presente accordo è possibile eliminare i propri account e interrompere l'utilizzo dei nostri servizi. Alcuni termini sopravviveranno nonostante ciò come scritto nella sezione sopravvivenza.
 L'organizzazione ha il diritto a sospendere o eliminare l'account dell'utente e/o il suo accesso ad alcuni o a tutti i nostri servizi, con o senza preavviso, a propria discrezione e per qualsiasi ragione. Alcune ragioni sono:
@@ -95,23 +93,18 @@ L'organizzazione ha il diritto a sospendere o eliminare l'account dell'utente e/
 - L'account utente è rimasto inattivo per molto tempo.
 - Continuare a permettere al tuo account di essere attivo, dandoti accesso ad alcuni o a tutti i servizi, o ospitare i tuoi contenuti comportino un rischio per l'organizzazione, altri utenti o terzi.
 Tuttavia, sarai avvisato per tempo di ciò, se ragionevole o se richiesto dalla legge vigente.
-
 # 6. Ricorsi
 L'organizzazione tiene molto alla trasparenza e lavora per dare agli utenti un quadro chiaro delle decisioni assunte. L'utente può contestare ogni misura adottata ai sensi dei termini o delle altre informative. Ogni richiesta deve essere inviata entro 2 (DUE) mesi dalla decisione.
-
 # 7. Indennizzo
 Se l'utente utilizza i servizi per conto di un'azienda o di un'entità legale e non in veste individuale, dovrà manlevare e tenere indenne l'organizzazione e i suoi funzionari, amministratori e agenti da e contro ogni e qualsiasi rivendicazione, responsabilità, danno e costo (incluse le ragionevoli spese legali e contabili) relativi a
 1. l'accesso o l'utilizzo dei nostri servizi.
 2. i contenuti dell'utente.
 3. la violazione dei presenti termini.
-
 # 8. I Servizi
 L'organizzazione lavora assiduamente per offrire il meglio da tutti i servizi, ma ci sono degli aspetti che non possono essere garantiti.
 Nella misura massima consentita dalla legge, l'organizzazione e i suoi collaboratori non forniscono alcuna garanzia sui servizi. I servizi vengono forniti "così come sono". Inoltre escludiamo esplicitamente qualsiasi garanzia di commerciabilità, idoneità per uno scopo, quieto godimento o non violazione e qualsivoglia garanzia che sorga nel corso di trattative o derivi da consuetudini commerciali. Le leggi di alcune giurisdizioni non consentono le limitazioni sulle garanzie implicite. Nella misura in cui tali garanzie non possano essere negate ai sensi delle leggi della giurisdizione dell'utente, limitiamo la durata e i rimedi di tali garanzie nella misura massima consentita da tali leggi.
-
 # 9. Le spese
 L'utente è responsabile per le spese effettuate per accedere ai nostri servizi, incluse le tariffe per i dati e per la messaggistica, e inclusi i costi di giochi e qualsiasi altro software richiesto per accederci.
-
 # 10. Limitazione della responsabilità
 L'organizzazione non esclude o limita la sua responsabilità nei confronti dei suoi utenti dove sarebbe illegale farlo. In nazioni in cui i tipi di esclusione sottostanti non sono permessi, siamo responsabili nei tuoi confronti solo di perdite e danni che sono una conseguenza prevedibile della nostra mancanza di usare diligenza e perizia, o la sostanziale violazione del nostro contratto con te da parte nostra. Questo paragrafo non inficia sui diritti del consumatore che non possono essere revocati da nessun'altro contratto od accordo.
 
@@ -130,7 +123,6 @@ Oltre ai tipi di responsabilità non limitabili per legge, l'organizzazione limi
 L'organizzazione non è responsabile per la condotta o i contenuti di qualsiasi utente dei nostri servizi.
 
 Le esclusioni e le limitazioni dei danni di cui sopra sono elementi fondamentali della base dell'accordo tra l'utente e l'organizzazione.
-
 # Sopravvivenza
  Qualsiasi parte de i termini che, per sua natura, sopravviva alla rescissione dei termini stessi, sopravviverà. Come permesso dalla legge vigente, questo include ma non è limitato quanto segue:
 - il nostro diritto di conservare ed esporre alcuni dati;

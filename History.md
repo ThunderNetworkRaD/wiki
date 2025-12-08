@@ -12,7 +12,7 @@ slug: history
 Gran parte di questo documento è narrato dal punto di vista di KillerBossOriginal.
 
 Con "ancora membro" si intende 
-# ?? (2012 -2016)
+# ?? (2012-2016)
 All'età di sei anni cominciava a formarsi un gruppo di amici, composto da me e dal mio migliore amico dell'epoca, mio omonimo. Ci incontravamo al parco, dove giocavamo con i bastoni come se fossero fucili. Avevamo una base con il "computer centrale" rappresentato da un vecchio albero tagliato e un "archivio" costituito da una piccola area circolare formata da giovani alberi con radici comuni. Giocavamo e ci divertivamo fino all'inizio delle scuole elementari, quando ci separammo. Da allora ci vedevamo molto meno, ma poiché le nostre nonne abitavano vicine, ogni tanto ci incontravamo. Questo gruppo non si è mai sciolto veramente; è rimasto dentro di noi fino a quando...
 # M.I.F.S. (2016-2018)
 ...nel 2016, io e un amico delle elementari volemmo creare un gruppo di amici. Mi ricordai dell'esperienza dell'asilo al parco e gli proposi di rifondarlo con un nuovo nome. Poco dopo, però, litigammo, rimasi da solo in questo gruppetto e decisi di chiamare il gruppo M.I.F.S. (Militari Italiani Fatutto Spia; non avevo né un buon italiano né una grande immaginazione).

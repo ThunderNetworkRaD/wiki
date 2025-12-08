@@ -2,14 +2,14 @@
 title: Rules
 description: Rules for the community.
 image: 
-date: 2025.02.16T18.00.00.000Z
+date: 2025-04-03T16:00:00
 public: "true"
 slug: rules
 ---
 
-| Ultimo aggiornamento | 02/12/2024 |
+| Ultimo aggiornamento | 03/04/2025 |
 | -------------------- | ---------- |
-| In vigore da         | 02/11/2024 |
+| In vigore da         | 10/04/2025 |
 
 Le regole sono obblighi da seguire per la convivenza con altre persone. Noi vogliamo che le nostre comunità siano il più accoglienti possibile per tutti.
 # Regolamento
@@ -22,8 +22,17 @@ Pensiamo che un buon regolamento sia sempre importante per non cadere nell'anarc
 	> Le offese verranno punite severamente come il moderatore ritiene opportuno.
 ### B - Propaganda
 La propaganda di qualsiasi tipo (eg: politica, religiosa, comunitaria) è vietata. La nostra comunità non è e non vogliamo che sia un centro di arruolamento.
+### C - Comportamento nei canali pubblici
+Per il quieto vivere nelle vocali rispetta il motivo per cui è stata avviata la chiamata.
+Il motivo se impostato può essere modificato solo tramite il consenso di colui che è entrato per primo.
+
+Il motivo del canale può essere impostato inviandoci un messaggio dentro o utilizzando la funzione "stato del canale".
+
+L'utente che imposta il motivo del canale, ha il completo diritto a segnalare qualsiasi persona entri e non rispetti i termini prestabiliti.
+
+Ad esempio, se un canale è dedicato ad un argomento specifico per quella chiamata, tutti quelli che entrano non devono interferire o interrompere il normale svolgimento di suddetta attività.
 ## 2 - Comportamento con lo Staff
-### A - Impersonificazione
+### A - Personificazione
 Non fare finta di essere un membro dello staff se non lo sei, un aiuto è sempre ben accetto, se vuoi aiutare i membri puoi farlo, ma ricordati di mantenere il tuo posto.
 Le candidature sono sempre aperte al pubblico.
 ### B - Interferire con lo staff
@@ -53,6 +62,8 @@ I 3 appelli possono essere:
 2. grado 2: assieme a un membro diverso dell'Head Staff, si ricontrolla tutto.
 3. grado 3: assieme a un membro del consiglio di Amministrazione, si ricontrolla la validità e si decide se annullare il provvedimento. Per raggiungere questo bisogna avere l'autorizzazione durante l'appello di grado 2.
 Se a seguito dell'appello o durante un controllo dei report dello staff viene trovato un atto ingiusto, se si riesce a dimostrare il volere del moderatore di commettere quell'atto, esso sarà punito.
+
+Se non si riesce ad avviare un appello e non si hanno contatti con qualcuno che può farlo, è possibile scrivere a thundernetwork.org@gmail.com .
 ### B - La conoscenza
 Sapere dove uno ha sbagliato molto spesso è importante, perciò ti diamo il diritto di sapere sempre un motivo per un atto di moderazione.
 ## 5 - Gli Affari Interni
